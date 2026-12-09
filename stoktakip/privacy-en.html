@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | StokJet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f6fc;
+            margin: 0;
+            padding: 40px 20px;
+            color: #0f172a;
+            line-height: 1.65;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid #dbeafe;
+            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+        .last-update {
+            font-size: 14px;
+            color: #0369a1;
+            margin-bottom: 30px;
+            display: block;
+            font-weight: 600;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 30px;
+            border-bottom: 2px solid #eff6ff;
+            padding-bottom: 8px;
+            color: #0c2d52;
+        }
+        p, ul {
+            font-size: 15px;
+            color: #475569;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .contact-box {
+            background-color: #eff6ff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 40px;
+            border: 1px solid #bfdbfe;
+        }
+        .footer-link {
+            display: inline-block;
+            text-decoration: none;
+            color: #0369a1;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-nav">
+        <a href="index.html" class="footer-link">← Back</a>
+        <a href="privacy.html" class="footer-link">Türkçe</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <span class="last-update">Last updated: December 9, 2026</span>
+
+    <p>This Privacy Policy explains what data may be processed when you use <strong>StokJet</strong> (Inventory, Barcode POS &amp; Ledger Management), how that data is handled, and your rights over your information.</p>
+
+    <h2>1. Offline-First Architecture &amp; Local Storage</h2>
+    <p>StokJet is designed as an <strong>offline-first</strong> application to protect your business privacy. All commercial records you enter—including products, barcodes, warehouse quantities, customer/supplier ledgers, sales, purchases, returns, cash/bank transactions, quotes, notes, and due reminders—are stored locally in your device's SQLite database by default. The developer cannot access or host your business database on external servers.</p>
+
+    <h2>2. Data Categories &amp; Device Permissions</h2>
+    <ul>
+        <li><strong>Inventory &amp; Product Data:</strong> Product names, SKUs, barcodes, categories, units, VAT rates, buy/sell prices, warehouse stock quantities, and optional product images.</li>
+        <li><strong>Accounts &amp; Transactions:</strong> Customer and supplier cards (name, phone, email, address, notes), sales/purchase documents, collections, payments, expenses, due dates, and cash/bank transfers.</li>
+        <li><strong>Camera &amp; Photo Library:</strong> Camera access is used solely to scan product barcodes, and photo library access is used solely to attach product photos. Microphone access is never requested.</li>
+        <li><strong>Contacts (Optional):</strong> When you choose "Pick from contacts" on the account creation screen, only the contact details you select (name, phone, email, address) are copied into your local app database. Your address book is never uploaded.</li>
+        <li><strong>Local Notifications:</strong> Weekly backup reminders and low-stock or due alerts enabled by you are scheduled strictly on-device.</li>
+        <li><strong>Subscriptions &amp; Purchase Verification:</strong> PRO subscriptions and lifetime purchases on Apple App Store and Google Play Store are verified via RevenueCat using anonymous store transaction tokens.</li>
+        <li><strong>Optional Cloud Backup:</strong> If you enable Google Drive backup, backup files are stored strictly inside your own Google Drive account's private app folder (<code>appDataFolder</code>).</li>
+    </ul>
+
+    <h2>3. Purpose of Processing</h2>
+    <ul>
+        <li>To operate multi-warehouse inventory control, barcode Quick POS, stock counts, and transfers,</li>
+        <li>To track customer/supplier balances, due aging, Profit–Loss, and VAT summaries,</li>
+        <li>To generate 80mm thermal receipts, barcode labels, PDF statements, quotes, and Excel workbooks,</li>
+        <li>To back up and restore your database via local JSON files or your Google Drive account upon request,</li>
+        <li>To verify PRO entitlement status.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p>StokJet uses only the following third-party services for the purposes described above:</p>
+    <ul>
+        <li><strong>RevenueCat:</strong> In-app purchase and PRO entitlement verification.</li>
+        <li><strong>Google Sign-In &amp; Google Drive API:</strong> Strictly for optional backup and restore to your personal Google Drive storage.</li>
+        <li><strong>Apple Sign-In / Apple StoreKit / Google Play Billing:</strong> Authentication for optional cloud backup and secure store purchases.</li>
+    </ul>
+
+    <h2>5. Data Security &amp; Deletion</h2>
+    <p>All business records remain on your device. Uninstalling the app deletes all local data from your device. If you used Google Drive backup, you can disconnect your Google account inside the app or revoke access anytime in your Google Account permissions.</p>
+
+    <h2>6. Your Rights &amp; Contact</h2>
+    <p>Under GDPR and applicable data protection laws, you retain full control over your data. For any privacy questions or requests, please contact us:</p>
+
+    <div class="contact-box">
+        <strong>Contact:</strong><br>
+        Developer: Ahmet Dayan<br>
+        Email: <a href="mailto:hsn.dyn721@gmail.com" style="color: #0369a1; font-weight: 600;">hsn.dyn721@gmail.com</a>
+    </div>
+
+    <p style="font-size: 12px; margin-top: 30px; color: #94a3b8;">
+        <em><strong>Legal Notice:</strong> StokJet is an internal inventory and operational ledger tool; it does not replace certified accounting, e-invoicing integration, or official tax advisory services.</em>
+    </p>
+</div>
+
+</body>
+</html>
