@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parabay — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root { --bg:#F4F7FB; --card:#FFFFFF; --text:#101828; --muted:#64748B; --primary:#007AFF; --border:#E0E6EF; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B1220; --card:#151E2E; --text:#F1F5F9; --muted:#94A3B8; --primary:#409CFF; --border:#2C394C; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:28px 18px 56px; }
+    .langs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+    .langs button { border:1px solid var(--border); background:var(--card); color:var(--text); border-radius:999px; padding:6px 14px; font-weight:600; font-size:13px; cursor:pointer; }
+    .langs button.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:24px; padding:28px 24px; }
+    h1 { margin:0 0 6px; font-size:26px; }
+    .meta { color:var(--muted); font-size:13px; margin-bottom:22px; }
+    h2 { font-size:17px; margin:22px 0 8px; }
+    p, li { color:var(--text); font-size:15px; }
+    ul { padding-inline-start:20px; }
+    a { color:var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langs" id="langs"></div>
+    <article class="card" id="content"></article>
+  </div>
+  <script>
+    const copy = {
+      tr: {
+        dir:'ltr', title:'Parabay — Gizlilik Politikası', updated:'Son güncelleme: Aralık 2026',
+        sections:[
+          ['1. Verileriniz Cihazınızda Kalır','Parabay, kişisel, aile ve işletme gelir-gider kayıtlarınızı yalnızca cihazınızdaki yerel SQLite veritabanında saklar. Hesap açma zorunluluğu yoktur; finansal kayıtlarınız herhangi bir bulut finans sunucusuna aktarılmaz ve reklam amacıyla işlenmez.'],
+          ['2. Şifreli Yerel Yedekleme ve CSV','İsterseniz verilerinizi kendi belirlediğiniz parola ile şifrelenmiş yerel yedek (.hesabim) veya CSV olarak dışa aktarabilirsiniz. Bu dosyaların saklanması ve paylaşımı tamamen sizin kontrolünüzdedir.'],
+          ['3. Abonelik ve Satın Alma İşlemleri','Parabay PRO abonelikleri Apple App Store ve Google Play üzerinden işlenir. Ödeme bilgileri tarafımızca görülmez veya saklanmaz; abonelik doğrulama durumu mağaza altyapısı (RevenueCat / StoreKit / Google Play Billing) üzerinden anonim abonelik kimliği ile doğrulanır.'],
+          ['4. Bildirimler','Hatırlatma bildirimleri yalnızca cihaz içi yerel bildirim olarak planlanır; uzak sunucu üzerinden takip edilmez.'],
+          ['5. İletişim','Gizlilik sorularınız için GitHub profilimiz veya mağaza geliştirici iletişim adresi üzerinden bize ulaşabilirsiniz.']
+        ]
+      },
+      en: {
+        dir:'ltr', title:'Parabay — Privacy Policy', updated:'Last updated: December 2026',
+        sections:[
+          ['1. Your Financial Data Stays on Your Device','Parabay stores your personal, family, and business income and expense records exclusively in the local SQLite database on your device. No account sign-up is required, and your financial records are never uploaded to a cloud finance server or used for advertising.'],
+          ['2. Encrypted Local Backups & CSV','You may optionally export your data as a password-encrypted local backup (.hesabim) or CSV file. Storage and sharing of exported files remain solely under your control.'],
+          ['3. Subscriptions & Purchases','Parabay PRO subscriptions are processed by Apple App Store and Google Play. We never see or store your payment card details; subscription status is verified via store billing infrastructure (RevenueCat / StoreKit / Google Play Billing) using an anonymous app user identifier.'],
+          ['4. Notifications','Reminder notifications are scheduled locally on your device without remote push tracking.'],
+          ['5. Contact','For privacy questions, please reach out via the developer contact listed on the App Store / Google Play.']
+        ]
+      },
+      de: {
+        dir:'ltr', title:'Parabay — Datenschutzerklärung', updated:'Zuletzt aktualisiert: Dezember 2026',
+        sections:[
+          ['1. Ihre Daten bleiben auf Ihrem Gerät','Parabay speichert Ihre privaten, familiären und geschäftlichen Finanzdaten ausschließlich lokal in der SQLite-Datenbank Ihres Geräts. Es ist kein Konto erforderlich; Ihre Finanzdaten werden weder in eine Cloud hochgeladen noch für Werbung genutzt.'],
+          ['2. Verschlüsselte lokale Backups & CSV','Sie können Ihre Daten optional als passwortgeschütztes lokales Backup (.hesabim) oder als CSV-Datei exportieren. Die Aufbewahrung liegt allein in Ihrer Verantwortung.'],
+          ['3. Abonnements & Käufe','Parabay PRO-Abonnements werden über den Apple App Store oder Google Play abgewickelt. Zahlungsdaten werden von uns nicht gespeichert; der Abostatus wird über die Store-Abrechnung (RevenueCat / StoreKit / Google Play Billing) anonym geprüft.'],
+          ['4. Benachrichtigungen','Erinnerungen werden ausschließlich lokal auf Ihrem Gerät geplant.'],
+          ['5. Kontakt','Bei Fragen zum Datenschutz nutzen Sie bitte die Entwickler-Kontaktadresse im jeweiligen App Store.']
+        ]
+      },
+      es: {
+        dir:'ltr', title:'Parabay — Política de Privacidad', updated:'Última actualización: diciembre de 2026',
+        sections:[
+          ['1. Tus datos permanecen en tu dispositivo','Parabay guarda tus registros financieros personales, familiares y de negocio únicamente en la base de datos SQLite local de tu dispositivo. No exige registro de cuenta ni sube tus finanzas a servidores en la nube ni muestra anuncios.'],
+          ['2. Copias cifradas y CSV','Puedes exportar tus datos como copia local cifrada con contraseña (.hesabim) o archivo CSV. El almacenamiento de esos archivos queda bajo tu control exclusivo.'],
+          ['3. Suscripciones y compras','Las suscripciones de Parabay PRO se procesan mediante Apple App Store y Google Play. Nunca accedemos a tus datos bancarios; el estado de la suscripción se valida mediante la infraestructura de la tienda (RevenueCat / StoreKit / Google Play Billing).'],
+          ['4. Notificaciones','Los recordatorios se programan de forma local en tu dispositivo.'],
+          ['5. Contacto','Para consultas de privacidad, utiliza el contacto del desarrollador indicado en la tienda.']
+        ]
+      },
+      pt: {
+        dir:'ltr', title:'Parabay — Política de Privacidade', updated:'Última atualização: dezembro de 2026',
+        sections:[
+          ['1. Seus dados ficam no seu dispositivo','O Parabay armazena seus registros financeiros pessoais, familiares e comerciais exclusivamente no banco SQLite local do seu dispositivo. Não exigimos cadastro nem enviamos seus dados financeiros para a nuvem ou para anúncios.'],
+          ['2. Backups criptografados e CSV','Você pode exportar seus dados em backup local criptografado por senha (.hesabim) ou arquivo CSV, mantendo controle total sobre seus arquivos.'],
+          ['3. Assinaturas e compras','As assinaturas Parabay PRO são processadas pela Apple App Store e Google Play. Não coletamos dados de pagamento; o status da assinatura é validado pela infraestrutura da loja (RevenueCat / StoreKit / Google Play Billing).'],
+          ['4. Notificações','Os lembretes são agendados localmente no seu dispositivo.'],
+          ['5. Contato','Em caso de dúvidas sobre privacidade, entre em contato pelo e-mail de suporte listado na loja.']
+        ]
+      },
+      ar: {
+        dir:'rtl', title:'Parabay — سياسة الخصوصية', updated:'آخر تحديث: ديسمبر 2026',
+        sections:[
+          ['1. تبقى بياناتك على جهازك','يحفظ تطبيق Parabay سجلاتك المالية الشخصية والعائلية وللأعمال محلياً داخل قاعدة بيانات SQLite على جهازك فقط. لا يُطلب إنشاء حساب، ولا تُرفع بياناتك المالية إلى خوادم سحابية ولا تُستخدم للإعلانات.'],
+          ['2. النسخ الاحتياطي المشفر و CSV','يمكنك تصدير بياناتك كنسخة احتياطية محلية مشفرة بكلمة مرور (.hesabim) أو كملف CSV، ويبقى حفظ الملفات تحت مسؤوليتك الكاملة.'],
+          ['3. الاشتراكات والمشتريات','تتم معالجة اشتراكات Parabay PRO عبر Apple App Store و Google Play. لا نطّلع على بيانات بطاقتك، ويُتحقق من حالة الاشتراك عبر بنية المتجر (RevenueCat / StoreKit / Google Play Billing).'],
+          ['4. الإشعارات','تُجدول التذكيرات محلياً على جهازك فقط.'],
+          ['5. التواصل','لأي استفسار حول الخصوصية، يرجى التواصل عبر بيانات المطور في متجر التطبيقات.']
+        ]
+      }
+    };
+    const labels = { tr:'Türkçe', en:'English', de:'Deutsch', es:'Español', pt:'Português', ar:'العربية' };
+    const params = new URLSearchParams(location.search);
+    let active = copy[params.get('lang')] ? params.get('lang') : 'tr';
+    function render() {
+      const c = copy[active];
+      document.documentElement.lang = active;
+      document.documentElement.dir = c.dir;
+      document.getElementById('langs').innerHTML = Object.keys(labels).map(k =>
+        `<button class="${k===active?'active':''}" onclick="setLang('${k}')">${labels[k]}</button>`
+      ).join('');
+      document.getElementById('content').innerHTML =
+        `<h1>${c.title}</h1><div class="meta">${c.updated}</div>` +
+        c.sections.map(([h,p]) => `<h2>${h}</h2><p>${p}</p>`).join('');
+    }
+    window.setLang = function(k){ active = k; history.replaceState(null,'','?lang='+k); render(); };
+    render();
+  </script>
+</body>
+</html>

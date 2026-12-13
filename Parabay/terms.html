@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parabay — Terms of Use / Kullanım Koşulları</title>
+  <style>
+    :root { --bg:#F4F7FB; --card:#FFFFFF; --text:#101828; --muted:#64748B; --primary:#007AFF; --border:#E0E6EF; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B1220; --card:#151E2E; --text:#F1F5F9; --muted:#94A3B8; --primary:#409CFF; --border:#2C394C; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:28px 18px 56px; }
+    .langs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+    .langs button { border:1px solid var(--border); background:var(--card); color:var(--text); border-radius:999px; padding:6px 14px; font-weight:600; font-size:13px; cursor:pointer; }
+    .langs button.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:24px; padding:28px 24px; }
+    h1 { margin:0 0 6px; font-size:26px; }
+    .meta { color:var(--muted); font-size:13px; margin-bottom:22px; }
+    h2 { font-size:17px; margin:22px 0 8px; }
+    p { color:var(--text); font-size:15px; }
+    a { color:var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="langs" id="langs"></div>
+    <article class="card" id="content"></article>
+  </div>
+  <script>
+    const eulaLink = '<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>';
+    const copy = {
+      tr: {
+        dir:'ltr', title:'Parabay — Kullanım Koşulları', updated:'Son güncelleme: Aralık 2026',
+        sections:[
+          ['1. Hizmetin Kapsamı','Parabay, kişisel, aile ve küçük işletme gelir-gider, bütçe, hedef, borç/alacak ve not takibi için tasarlanmış yerel öncelikli bir finans uygulamasıdır. Uygulama mali müşavirlik, vergi veya yatırım danışmanlığı sunmaz.'],
+          ['2. Parabay PRO Aboneliği ve Otomatik Yenileme','Parabay PRO aylık ve yıllık otomatik yenilenen abonelik seçenekleri sunar. Uygun kullanıcılar için 7 günlük ücretsiz deneme sunulabilir. Deneme süresi bitmeden en az 24 saat önce iptal edilmediği takdirde abonelik seçilen dönem için mağaza fiyatından otomatik yenilenir.'],
+          ['3. İptal ve Satın Alımları Geri Yükleme','Aboneliğinizi istediğiniz zaman Apple App Store veya Google Play hesap ayarlarından yönetebilir veya iptal edebilirsiniz. Abonelik sona erdiğinde mevcut finansal kayıtlarınız silinmez; yalnızca ücretsiz plan limitleri uygulanır.'],
+          ['4. Apple Standart EULA','iOS cihazlarda Parabay kullanımı aynı zamanda ' + eulaLink + ' koşullarına tabidir.'],
+          ['5. Veri Sorumluluğu','Finansal veriler cihazınızda saklandığı için düzenli olarak uygulama içi şifreli yedek (.hesabim) almanız önerilir.']
+        ]
+      },
+      en: {
+        dir:'ltr', title:'Parabay — Terms of Use', updated:'Last updated: December 2026',
+        sections:[
+          ['1. Scope of Service','Parabay is a local-first personal, family, and small-business finance tracker for income, expenses, budgets, goals, debts, and notes. It does not provide accounting, tax, or investment advice.'],
+          ['2. Parabay PRO Subscriptions & Auto-Renewal','Parabay PRO offers monthly and yearly auto-renewing subscriptions. Eligible users may receive a 7-day free trial. Unless canceled at least 24 hours before the end of the trial or billing period, the subscription automatically renews at the applicable store price.'],
+          ['3. Cancellation & Restore Purchases','You can manage or cancel your subscription anytime in your Apple App Store or Google Play account settings. When a subscription expires, your existing financial records are never deleted; free plan limits simply apply to new items.'],
+          ['4. Apple Standard EULA','On iOS devices, your use of Parabay is also governed by the ' + eulaLink + '.'],
+          ['5. Local Data Responsibility','Because financial records are stored locally on your device, we recommend creating encrypted backups (.hesabim) regularly.']
+        ]
+      },
+      de: {
+        dir:'ltr', title:'Parabay — Nutzungsbedingungen', updated:'Zuletzt aktualisiert: Dezember 2026',
+        sections:[
+          ['1. Leistungsumfang','Parabay ist eine lokal arbeitende Finanz-App für Privat-, Familien- und Geschäftsbudgets. Sie ersetzt keine Steuer-, Rechts- oder Anlageberatung.'],
+          ['2. Parabay PRO Abonnement & Verlängerung','Parabay PRO bietet monatliche und jährliche automatisch verlängernde Abonnements. Berechtigte Nutzer erhalten ggf. eine 7-tägige kostenlose Testphase. Ohne Kündigung mindestens 24 Stunden vor Ablauf verlängert sich das Abo automatisch zum Store-Preis.'],
+          ['3. Kündigung & Wiederherstellung','Abonnements können jederzeit in den Einstellungen des Apple App Store oder Google Play verwaltet und gekündigt werden. Nach Ablauf bleiben bestehende Finanzdaten vollständig erhalten.'],
+          ['4. Apple Standard-EULA','Auf iOS-Geräten gilt ergänzend die ' + eulaLink + '.'],
+          ['5. Datensicherung','Da alle Finanzdaten lokal gespeichert werden, empfehlen wir regelmäßige verschlüsselte Backups (.hesabim).']
+        ]
+      },
+      es: {
+        dir:'ltr', title:'Parabay — Términos de Uso', updated:'Última actualización: diciembre de 2026',
+        sections:[
+          ['1. Alcance del servicio','Parabay es una aplicación financiera local para gestionar ingresos, gastos, presupuestos, metas y deudas. No constituye asesoramiento fiscal ni financiero.'],
+          ['2. Suscripciones Parabay PRO','Parabay PRO ofrece suscripciones mensuales y anuales con renovación automática. Los usuarios elegibles pueden acceder a 7 días gratis. Si no se cancela al menos 24 horas antes del cierre del periodo, se renueva automáticamente al precio vigente en la tienda.'],
+          ['3. Cancelación y restauración','Puedes gestionar o cancelar tu suscripción en cualquier momento desde Apple App Store o Google Play. Al vencer, tus registros financieros nunca se eliminan.'],
+          ['4. EULA estándar de Apple','En dispositivos iOS también aplica el ' + eulaLink + '.'],
+          ['5. Copias de seguridad','Dado que los datos residen en tu dispositivo, recomendamos realizar copias cifradas (.hesabim) con regularidad.']
+        ]
+      },
+      pt: {
+        dir:'ltr', title:'Parabay — Termos de Uso', updated:'Última atualização: dezembro de 2026',
+        sections:[
+          ['1. Escopo do serviço','O Parabay é um aplicativo financeiro local para controle de receitas, despesas, orçamentos, metas e dívidas. Não presta consultoria contábil ou de investimentos.'],
+          ['2. Assinaturas Parabay PRO','O Parabay PRO oferece assinaturas mensais e anuais com renovação automática. Usuários elegíveis podem receber 7 dias grátis. Sem cancelamento com pelo menos 24 horas de antecedência, a assinatura renova automaticamente pelo preço da loja.'],
+          ['3. Cancelamento e restauração','Gerencie ou cancele sua assinatura a qualquer momento pela Apple App Store ou Google Play. Quando a assinatura expira, seus dados financeiros nunca são apagados.'],
+          ['4. EULA Padrão da Apple','Em dispositivos iOS, aplica-se também o ' + eulaLink + '.'],
+          ['5. Responsabilidade pelos dados','Como os registros ficam no seu dispositivo, recomendamos gerar backups criptografados (.hesabim) regularmente.']
+        ]
+      },
+      ar: {
+        dir:'rtl', title:'Parabay — شروط الاستخدام', updated:'آخر تحديث: ديسمبر 2026',
+        sections:[
+          ['1. نطاق الخدمة','تطبيق Parabay أداة محلية لإدارة الدخل والمصروفات والميزانيات والأهداف والديون، ولا يقدم استشارات ضريبية أو استثمارية.'],
+          ['2. اشتراكات Parabay PRO والتجديد التلقائي','يوفر Parabay PRO اشتراكات شهرية وسنوية تتجدد تلقائياً، وقد يتاح للمستخدمين المؤهلين تجربة مجانية لمدة 7 أيام. يتجدد الاشتراك تلقائياً بسعر المتجر ما لم يُلغَ قبل 24 ساعة على الأقل من نهاية الفترة.'],
+          ['3. الإلغاء واستعادة المشتريات','يمكنك إدارة الاشتراك أو إلغاؤه في أي وقت من إعدادات Apple App Store أو Google Play. لا تُحذف سجلاتك المالية عند انتهاء الاشتراك.'],
+          ['4. اتفاقية Apple القياسية (EULA)','على أجهزة iOS يخضع الاستخدام أيضاً لـ ' + eulaLink + '.'],
+          ['5. النسخ الاحتياطي','نظراً لحفظ البيانات محلياً على جهازك، ننصح بإنشاء نسخ احتياطية مشفرة (.hesabim) بانتظام.']
+        ]
+      }
+    };
+    const labels = { tr:'Türkçe', en:'English', de:'Deutsch', es:'Español', pt:'Português', ar:'العربية' };
+    const params = new URLSearchParams(location.search);
+    let active = copy[params.get('lang')] ? params.get('lang') : 'tr';
+    function render() {
+      const c = copy[active];
+      document.documentElement.lang = active;
+      document.documentElement.dir = c.dir;
+      document.getElementById('langs').innerHTML = Object.keys(labels).map(k =>
+        `<button class="${k===active?'active':''}" onclick="setLang('${k}')">${labels[k]}</button>`
+      ).join('');
+      document.getElementById('content').innerHTML =
+        `<h1>${c.title}</h1><div class="meta">${c.updated}</div>` +
+        c.sections.map(([h,p]) => `<h2>${h}</h2><p>${p}</p>`).join('');
+    }
+    window.setLang = function(k){ active = k; history.replaceState(null,'','?lang='+k); render(); };
+    render();
+  </script>
+</body>
+</html>
