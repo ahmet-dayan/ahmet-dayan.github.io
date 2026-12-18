@@ -1,18 +1,21 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gizlilik Politikası | Yevmiye & CeptePuantaj</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Gizlilik Politikası | Yevmiye &amp; CeptePuantaj</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Inter', 'Cairo', sans-serif;
             background-color: #f7f3e9;
             margin: 0;
             padding: 40px 20px;
             color: #2d3436;
-            line-height: 1.6;
+            line-height: 1.65;
+        }
+        html[dir="rtl"] body {
+            font-family: 'Cairo', 'Inter', sans-serif;
         }
         .container {
             max-width: 800px;
@@ -23,10 +26,46 @@
             border: 1px solid #e0d8c3;
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
+        .top-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+        .lang-switcher {
+            display: inline-flex;
+            gap: 6px;
+            background: #fff8e1;
+            border: 1px solid #e0d8c3;
+            padding: 4px;
+            border-radius: 12px;
+        }
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: #636e72;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 6px 13px;
+            border-radius: 9px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .lang-btn:hover {
+            color: #2d3436;
+            background: rgba(224, 216, 195, 0.35);
+        }
+        .lang-btn.active {
+            background: #2d3436;
+            color: #fff8e1;
+        }
         h1 {
             font-size: 32px;
             font-weight: 800;
-            margin-bottom: 10px;
+            margin: 14px 0 10px 0;
             color: #2d3436;
         }
         .last-update {
@@ -47,7 +86,7 @@
             color: #636e72;
         }
         ul {
-            padding-left: 20px;
+            padding-inline-start: 22px;
         }
         li {
             margin-bottom: 8px;
@@ -61,7 +100,6 @@
         }
         .footer-link {
             display: inline-block;
-            margin-top: 20px;
             text-decoration: none;
             color: #2d3436;
             font-weight: 600;
@@ -70,59 +108,229 @@
         .footer-link:hover {
             text-decoration: underline;
         }
+        .note-footer {
+            font-size: 12px;
+            margin-top: 30px;
+            color: #636e72;
+        }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <a href="index.html" class="footer-link">← Geri Dön</a>
-    
-    <h1>Gizlilik Politikası</h1>
-    <span class="last-update">Son güncelleme: 14 Mayıs 2026</span>
-
-    <p>Bu politika, <strong>Yevmiye & CeptePuantaj</strong> uygulamasını kullanırken hangi verilerin işlenebileceğini, bu verilerin ne için kullanıldığını ve kullanıcının veri üzerindeki haklarını açıklar.</p>
-
-    <h2>1. Toplanan Veriler</h2>
-    <p>Yevmiye & CeptePuantaj, sunduğu özelliklere bağlı olarak şu verileri işleyebilir:</p>
-    <ul>
-        <li>Hesap ve profil bilgileri</li>
-        <li>Çalışma kayıtları, yevmiye girişleri, puantaj ve ödeme takibi verileri</li>
-        <li>Bildirim tercihleri ve cihazla ilgili teknik bilgiler</li>
-        <li>Abonelik ve satın alma durumuna ilişkin sınırlı doğrulama verileri</li>
-    </ul>
-
-    <h2>2. Verileri Neden Kullanıyoruz</h2>
-    <ul>
-        <li>Kişiselleştirilmiş bir çalışma ve puantaj takip deneyimi sunmak</li>
-        <li>Hakediş hesaplamaları ve raporlamalar oluşturmak</li>
-        <li>Hatırlatmaları zamanlamak ve uygulama içi deneyimi iyileştirmek</li>
-        <li>Abonelik durumunu doğrulamak ve premium erişimi yönetmek</li>
-        <li>Hata ayıklama, güvenlik ve hizmet kalitesi için temel teknik kayıtları tutmak</li>
-    </ul>
-
-    <h2>3. Üçüncü Taraf Servisler</h2>
-    <p>Hizmeti sunabilmek için aşağıdaki güvenilir üçüncü taraf servisler kullanılabilir:</p>
-    <ul>
-        <li><strong>Supabase:</strong> Kimlik doğrulama, veritabanı ve güvenli depolama</li>
-        <li><strong>RevenueCat:</strong> Abonelik işlemleri ve yetki doğrulaması</li>
-    </ul>
-    <p>Bu servisler yalnızca ilgili özelliği çalıştırmak için gerekli kapsamda kullanılır.</p>
-
-    <h2>4. Veri Saklama ve Güvenlik</h2>
-    <p>Veriler, hizmetin sağlanması için gerekli olduğu süre boyunca veya yasal yükümlülükler gerektirdiği ölçüde saklanabilir. Verilerinizi korumak için makul teknik ve idari önlemler uygulamaktayız; ancak hiçbir dijital sistemin tamamen risksiz olmadığını kabul etmelisiniz.</p>
-
-    <h2>5. Veri Silme ve Kontrol Hakları</h2>
-    <p>Profil bilgilerinizi ve uygulama içi tercihlerinizi uygulama ayarlarından güncelleyebilir veya hesabınızı silebilirsiniz. Tüm verilerinizin silinmesi talebi için bizimle iletişime geçebilirsiniz.</p>
-
-    <div class="contact-box">
-        <strong>İletişim:</strong><br>
-        E-posta: <a href="mailto:hsn.dyn721@gmail.com" style="color: #2d3436;">hsn.dyn721@gmail.com</a>
+    <div class="top-row">
+        <a href="index.html" class="footer-link" id="back-link">← Geri Dön</a>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn" data-lang="tr" onclick="setLang('tr')">TR</button>
+            <button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+            <button type="button" class="lang-btn" data-lang="ar" onclick="setLang('ar')">AR</button>
+        </div>
     </div>
 
-    <p style="font-size: 12px; margin-top: 30px; color: #b2bec3;">
-        <em><strong>Önemli Not:</strong> Yevmiye & CeptePuantaj bir yönetim ve kayıt tutma yardımcısıdır; resmi muhasebe veya yasal danışmanlık yerine geçmez.</em>
-    </p>
+    <div id="content"></div>
 </div>
+
+<script>
+(function() {
+    var I18N = {
+        tr: {
+            dir: 'ltr',
+            docTitle: 'Gizlilik Politikası | Yevmiye & CeptePuantaj',
+            backText: '← Geri Dön',
+            html: `
+                <h1>Gizlilik Politikası</h1>
+                <span class="last-update">Son güncelleme: 18 Aralık 2026</span>
+                <p>Bu politika, <strong>Yevmiye &amp; CeptePuantaj</strong> uygulamasını kullanırken hangi verilerin işlenebileceğini, bu verilerin ne için kullanıldığını ve kullanıcının veri üzerindeki haklarını açıklar.</p>
+
+                <h2>1. Toplanan Veriler</h2>
+                <p>Yevmiye &amp; CeptePuantaj, sunduğu özelliklere bağlı olarak şu verileri işleyebilir:</p>
+                <ul>
+                    <li>Hesap, şirket logosu/antet ve profil bilgileri</li>
+                    <li>Çalışma kayıtları, yevmiye girişleri, puantaj, proje, gider, teklif ve ödeme takibi verileri</li>
+                    <li>Bildirim tercihleri ve cihazla ilgili temel teknik bilgiler</li>
+                    <li>Abonelik ve satın alma durumuna ilişkin sınırlı doğrulama verileri</li>
+                </ul>
+
+                <h2>2. Verileri Neden Kullanıyoruz</h2>
+                <ul>
+                    <li>Kişiselleştirilmiş ve güvenilir bir çalışma ile puantaj takip deneyimi sunmak</li>
+                    <li>Hakediş hesaplamaları, PDF ekstreler ve Excel raporları oluşturmak</li>
+                    <li>Kullanıcının isteğine bağlı olarak bulut yedekleme ve cihazlar arası senkronizasyon sağlamak</li>
+                    <li>Abonelik durumunu doğrulamak ve Pro erişimini yönetmek</li>
+                    <li>Hata ayıklama, güvenlik ve hizmet kalitesi için temel teknik kayıtları tutmak</li>
+                </ul>
+
+                <h2>3. Üçüncü Taraf Servisler</h2>
+                <p>Hizmeti sunabilmek için aşağıdaki güvenilir üçüncü taraf servisler kullanılabilir:</p>
+                <ul>
+                    <li><strong>Supabase:</strong> Kimlik doğrulama, veritabanı ve güvenli depolama</li>
+                    <li><strong>RevenueCat:</strong> Abonelik işlemleri ve yetki doğrulaması</li>
+                    <li><strong>Google Drive (İsteğe Bağlı):</strong> Kullanıcının açık onayı ile şifreli/kişisel yedekleme</li>
+                </ul>
+                <p>Bu servisler yalnızca ilgili özelliği çalıştırmak için gerekli kapsamda kullanılır.</p>
+
+                <h2>4. Veri Saklama ve Güvenlik</h2>
+                <p>Veriler, hizmetin sağlanması için gerekli olduğu süre boyunca cihazınızda veya seçtiğiniz yedekleme hesabınızda saklanır. Verilerinizi korumak için makul teknik ve idari önlemler uygulamaktayız; ancak hiçbir dijital sistemin tamamen risksiz olmadığını kabul etmelisiniz.</p>
+
+                <h2>5. Veri Silme ve Kontrol Hakları</h2>
+                <p>Profil bilgilerinizi ve uygulama içi tercihlerinizi uygulama ayarlarından güncelleyebilir, verilerinizi dışa aktarabilir veya silebilirsiniz. Tüm verilerinizin silinmesi talebi için bizimle iletişime geçebilirsiniz.</p>
+
+                <div class="contact-box">
+                    <strong>İletişim:</strong><br>
+                    E-posta: <a href="mailto:hsn.dyn721@gmail.com" style="color: #2d3436;">hsn.dyn721@gmail.com</a>
+                </div>
+
+                <p class="note-footer">
+                    <em><strong>Önemli Not:</strong> Yevmiye &amp; CeptePuantaj bir yönetim ve kayıt tutma yardımcısıdır; resmi muhasebe veya yasal danışmanlık yerine geçmez.</em>
+                </p>
+            `
+        },
+        en: {
+            dir: 'ltr',
+            docTitle: 'Privacy Policy | Yevmiye & CeptePuantaj',
+            backText: '← Back',
+            html: `
+                <h1>Privacy Policy</h1>
+                <span class="last-update">Last updated: December 18, 2026</span>
+                <p>This policy explains what data may be processed when using the <strong>Yevmiye &amp; CeptePuantaj</strong> application, how that data is used, and your rights regarding your information.</p>
+
+                <h2>1. Information We Process</h2>
+                <p>Depending on the features you use, Yevmiye &amp; CeptePuantaj may process the following data:</p>
+                <ul>
+                    <li>Account, company branding/letterhead, and profile details</li>
+                    <li>Attendance logs, daily wage entries, projects, expenses, quotes, and payment tracking records</li>
+                    <li>Notification preferences and basic device technical information</li>
+                    <li>Limited verification data related to subscription and in-app purchase status</li>
+                </ul>
+
+                <h2>2. How We Use Information</h2>
+                <ul>
+                    <li>To provide a tailored and reliable workforce attendance and site management experience</li>
+                    <li>To generate earnings calculations, corporate PDF statements, and Excel reports</li>
+                    <li>To provide optional cloud backup when explicitly enabled by the user</li>
+                    <li>To verify subscription status and manage Pro entitlements</li>
+                    <li>To maintain essential technical logs for troubleshooting, security, and service reliability</li>
+                </ul>
+
+                <h2>3. Third-Party Services</h2>
+                <p>To deliver core functionality, the following trusted third-party services may be used:</p>
+                <ul>
+                    <li><strong>Supabase:</strong> Authentication, database, and secure storage</li>
+                    <li><strong>RevenueCat:</strong> Subscription processing and entitlement verification</li>
+                    <li><strong>Google Drive (Optional):</strong> User-initiated personal backup storage</li>
+                </ul>
+                <p>These services are used strictly within the scope required to operate the respective feature.</p>
+
+                <h2>4. Data Retention &amp; Security</h2>
+                <p>Your records remain stored locally on your device or in your chosen backup account for as long as needed to provide the service. We apply reasonable technical and organizational safeguards to protect your data; however, no digital system can guarantee absolute security.</p>
+
+                <h2>5. Data Deletion &amp; Control Rights</h2>
+                <p>You may update your profile details and preferences inside the app settings, export your records, or delete your data at any time. You can also contact us directly to request complete data deletion.</p>
+
+                <div class="contact-box">
+                    <strong>Contact:</strong><br>
+                    Email: <a href="mailto:hsn.dyn721@gmail.com" style="color: #2d3436;">hsn.dyn721@gmail.com</a>
+                </div>
+
+                <p class="note-footer">
+                    <em><strong>Important Note:</strong> Yevmiye &amp; CeptePuantaj is a site operations and record-keeping assistant; it does not replace official accounting or legal advice.</em>
+                </p>
+            `
+        },
+        ar: {
+            dir: 'rtl',
+            docTitle: 'سياسة الخصوصية | يومية & CeptePuantaj',
+            backText: '→ رجوع',
+            html: `
+                <h1>سياسة الخصوصية</h1>
+                <span class="last-update">آخر تحديث: 18 ديسمبر 2026</span>
+                <p>توضح هذه السياسة البيانات التي قد تتم معالجتها عند استخدام تطبيق <strong>يومية &amp; CeptePuantaj</strong>، وكيفية استخدامها، وحقوقك المتعلقة ببياناتك.</p>
+
+                <h2>1. البيانات التي تتم معالجتها</h2>
+                <p>اعتماداً على الميزات التي تستخدمها، قد يعالج التطبيق البيانات التالية:</p>
+                <ul>
+                    <li>معلومات الحساب والشركة والشعار والملف الشخصي</li>
+                    <li>سجلات الحضور والانصراف والأجور اليومية والمشاريع والمصاريف وعروض الأسعار والمدفوعات</li>
+                    <li>تفضيلات الإشعارات والمعلومات التقنية الأساسية للجهاز</li>
+                    <li>بيانات تحقق محدودة متعلقة بحالة الاشتراك والمشتريات داخل التطبيق</li>
+                </ul>
+
+                <h2>2. لماذا نستخدم البيانات</h2>
+                <ul>
+                    <li>تقديم تجربة موثوقة ومخصصة لتتبع الحضور وإدارة المواقع والعمال</li>
+                    <li>إجراء حسابات المستحقات وإصدار كشوف الحسابات بصيغة PDF وتقارير Excel</li>
+                    <li>توفير النسخ الاحتياطي السحابي الاختياري عند تفعيله من قِبل المستخدم</li>
+                    <li>التحقق من حالة الاشتراك وإدارة صلاحيات نسخة Pro</li>
+                    <li>الاحتفاظ بسجلات تقنية أساسية لحل الأعطال وتعزيز الأمان وجودة الخدمة</li>
+                </ul>
+
+                <h2>3. خدمات الطرف الثالث</h2>
+                <p>لتشغيل الميزات الأساسية، قد يتم استخدام خدمات الطرف الثالث الموثوقة التالية:</p>
+                <ul>
+                    <li><strong>Supabase:</strong> المصادقة وقاعدة البيانات والتخزين الآمن</li>
+                    <li><strong>RevenueCat:</strong> معالجة الاشتراكات والتحقق من الصلاحيات</li>
+                    <li><strong>Google Drive (اختياري):</strong> حفظ النسخ الاحتياطية الشخصية بموافقة المستخدم</li>
+                </ul>
+                <p>تُستخدم هذه الخدمات فقط في النطاق اللازم لتشغيل الميزة المطلوبة.</p>
+
+                <h2>4. الاحتفاظ بالبيانات والأمان</h2>
+                <p>يتم حفظ البيانات محلياً على جهازك أو في حساب النسخ الاحتياطي الذي تختاره طالما دعت الحاجة لتقديم الخدمة. نطبق إجراءات تقنية وتنظيمية معقولة لحماية بياناتك، مع العلم أنه لا يوجد نظام رقمي خالٍ من المخاطر تماماً.</p>
+
+                <h2>5. حقوق الحذف والتحكم بالبيانات</h2>
+                <p>يمكنك تحديث بياناتك وتفضيلاتك من داخل إعدادات التطبيق أو تصدير سجلاتك أو حذفها في أي وقت. كما يمكنك التواصل معنا مباشرة لطلب حذف جميع بياناتك.</p>
+
+                <div class="contact-box">
+                    <strong>التواصل:</strong><br>
+                    البريد الإلكتروني: <a href="mailto:hsn.dyn721@gmail.com" style="color: #2d3436;">hsn.dyn721@gmail.com</a>
+                </div>
+
+                <p class="note-footer">
+                    <em><strong>ملاحظة هامة:</strong> تطبيق يومية &amp; CeptePuantaj هو أداة مساعدة للإدارة وتسجيل البيانات، ولا يُعد بديلاً عن المحاسبة الرسمية أو الاستشارة القانونية.</em>
+                </p>
+            `
+        }
+    };
+
+    function resolveInitialLang() {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get('lang');
+        if (q && I18N[q]) return q;
+        try {
+            var stored = localStorage.getItem('yevmiye_legal_lang');
+            if (stored && I18N[stored]) return stored;
+        } catch (e) {}
+        var nav = (navigator.language || '').toLowerCase();
+        if (nav.indexOf('en') === 0) return 'en';
+        if (nav.indexOf('ar') === 0) return 'ar';
+        return 'tr';
+    }
+
+    window.setLang = function(lang) {
+        if (!I18N[lang]) lang = 'tr';
+        var t = I18N[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = t.dir;
+        document.title = t.docTitle;
+        document.getElementById('content').innerHTML = t.html;
+        var back = document.getElementById('back-link');
+        back.textContent = t.backText;
+        back.setAttribute('href', 'index.html?lang=' + lang);
+
+        var btns = document.querySelectorAll('.lang-btn');
+        for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.toggle('active', btns[i].getAttribute('data-lang') === lang);
+        }
+        try { localStorage.setItem('yevmiye_legal_lang', lang); } catch (e) {}
+        if (window.history && window.history.replaceState) {
+            var url = new URL(window.location.href);
+            url.searchParams.set('lang', lang);
+            window.history.replaceState({}, '', url.toString());
+        }
+    };
+
+    window.setLang(resolveInitialLang());
+})();
+</script>
 
 </body>
 </html>
